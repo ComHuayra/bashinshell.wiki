@@ -16,7 +16,7 @@ Programas:
 ***
 
 ### Tres simples pasos:
-**A)** Editar el archivo de configuración de **~/.xscreensaver**.
+**1)** Editar el archivo de configuración de **~/.xscreensaver**.
 
 >*Nota: si no existe dicho archivo, es posible que nunca haya ejecutado el programa xscreensaver-demo*
 
@@ -27,10 +27,10 @@ Agregar la siguiente línea dentro del bloque _programs_:
 Éste ítem, "Video aleatorio", se mostrará luego en la lista de selección del programa _xscreensaver-demo_
 
 
-**B)** Copiar el _script_ [xscreensaver_movie.sh](https://github.com/daltomi/bashinshell/blob/master/xscreensaver_movie.sh) al directorio **~/.local/bin/**
+**2)** Copiar el _script_ [xscreensaver_movie.sh](https://github.com/daltomi/bashinshell/blob/master/xscreensaver_movie.sh) al directorio **~/.local/bin/**
 
 
-**C)** Adaptar el script:
+**3)** Adaptar el script:
 
 Las primeras líneas indica el lugar en que se ubican los vídeos a buscar:
 ```bash
