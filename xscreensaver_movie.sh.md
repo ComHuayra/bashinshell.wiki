@@ -1,7 +1,7 @@
 
 ### xscreensaver_movie.sh ###
 
-Éste script se utiliza con el programa xscreensaver-demo, para **reproducir vídeo como protector de pantalla**.
+Éste script se utiliza con el programa **xscreensaver**, para **reproducir vídeo como protector de pantalla**.
 
 Primero se buscan los archivos de vídeo en un directorio, luego de esa lista, se reproduce uno de ellos seleccionado aleatoriamente.
 
@@ -15,7 +15,7 @@ Programas:
 
 ***
 
-### Pasos:
+### Tres simples pasos:
 **A)** Editar el archivo de configuración de **~/.xscreensaver**.
 
 >*Nota: si no existe dicho archivo, es posible que nunca haya ejecutado el programa xscreensaver-demo*
