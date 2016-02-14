@@ -3,7 +3,7 @@
 
 Éste script se utiliza con el programa **xscreensaver**, para **reproducir vídeo como protector de pantalla**.
 
-Primero se buscan los archivos de vídeo en un directorio, luego de esa lista, se reproduce uno de ellos seleccionado aleatoriamente.
+Primero se buscan **todos** los archivos de vídeo en un directorio, luego de esa lista, se reproduce **uno** de ellos seleccionado aleatoriamente.([Opcional - Lista completa)](https://github.com/daltomi/bashinshell/wiki/xscreensaver_movie.sh/#opcional---lista-de-reproduci%C3%B3n-playlist-completa) 
 
 >_Nota: 'seleccionado aleatoriamente.' significa uno diferente (probablemente) cada vez que se activa el protector de pantalla_
 
@@ -62,6 +62,13 @@ Por ejemplo, yo utilice los términos: _'video ambient loop'_
 >_Nota: tenga en cuenta el tipo de licencia del vídeo._
 
 Luego, puede utilizar algún programa para descargar los vídeos, yo utilizo [youtube-dl](https://rg3.github.io/youtube-dl/).
+
+### Opcional - Lista de reprodución (playlist) completa.
+
+Si desea reproducir **todos los videos** de la lista modifique el script como [aquí](https://github.com/daltomi/bashinshell/blob/xscreensaver/xscreensaver_movie.sh) se muestra.
+>Nota: Si quiere que **MPV** elija aleatoriamente los vídeos de la lista, agrege el parámetro `--shuffle`.
+
+***
 
 Eso es todo :)
 
