@@ -46,11 +46,16 @@ Un poco más abajo se puede editar los formatos de vídeos que se listarán.
     for nombre in $(ls $videos/{*.avi,*.mp4,*.flv} 2>/dev/null)
 ...
 ```
-Los vídeos se reproducen sin sonido. Si no quiere ésta característica, elimine el parámetro de _mpv_:
+>Nota: Los vídeos se reproducen **sin sonido**. Si no quiere ésta característica, elimine el parámetro de _mpv_:
 ```bash
 --no-audio
 ```
-Finalmente, busque desde Google, vídeos para colocar en el directorio que indica la variable _vídeos_.
+
+***
+
+### Opcional - Descargar vídeos.
+
+Busque desde Google, vídeos para colocar en el directorio que indica la variable _vídeos_.
 
 Por ejemplo, yo utilice los términos: _'video ambient loop'_
 
