@@ -1,0 +1,46 @@
+### xscreensaver_movie.sh ###
+
+Éste script se utiliza con el programa xscreensaver-demo, para **reproducir vídeo como protector de pantalla**.
+
+Programas:
+* xscreensaver
+* [MPV](https://mpv.io/)
+* Y por supuesto, el script [xscreensaver_movie.sh](https://github.com/daltomi/bashinshell/blob/master/xscreensaver_movie.sh)
+
+***
+
+### Pasos:
+**A)** Editar el archivo de configuración de **~/.xscreensaver**.
+
+>*Nota: si no existe dicho archivo, es posible que nunca haya ejecutado el programa xscreensaver-demo*
+
+Agregar la siguiente línea dentro del bloque _programs_:
+```bash
+"Video aleatorio" $HOME/.local/bin/xscreensaver_movie.sh $XSCREENSAVER_WINDOW  \n\
+```
+Éste ítem, "Video aleatorio", se mostrara en la lista de selección del programa _xscreensaver-demo_
+
+
+**B)** Copiar el _script_ [xscreensaver_movie.sh](https://github.com/daltomi/bashinshell/blob/master/xscreensaver_movie.sh) al directorio **~/.local/bin/**
+
+
+**C)** Adaptar el script:
+
+Las primeras líneas indica el lugar en que se ubican los vídeos a buscar:
+```bash
+#!/bin/bash
+# Lugar en donde se encuentran los vídeos.  
+    videos=~/Video/xscreensaver
+...
+```
+Un poco más abajo se puede editar los formatos de vídeos que se listarán.
+```bash
+...
+# Listamos los archivos disponibles según formato.
+    for nombre in $(ls $videos/{*.avi,*.mp4,*.flv} 2>/dev/null)
+...
+```
+
+Eso es todo.
+
+Saludos.
