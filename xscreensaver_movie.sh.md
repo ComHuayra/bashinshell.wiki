@@ -2,10 +2,15 @@
 
 Éste script se utiliza con el programa xscreensaver-demo, para **reproducir vídeo como protector de pantalla**.
 
+Primero se buscan los archivos de vídeo en un directorio, luego de esa lista, se reproduce uno de ellos seleccionado aleatoriamente.
+
+>_Nota: 'seleccionado aleatoriamente.' significa uno diferente (probablemente) cada ves que se activa el protector de pantalla_
+
 Programas:
 * xscreensaver
 * [MPV](https://mpv.io/)
 * Y por supuesto, el script [xscreensaver_movie.sh](https://github.com/daltomi/bashinshell/blob/master/xscreensaver_movie.sh)
+
 
 ***
 
@@ -40,6 +45,17 @@ Un poco más abajo se puede editar los formatos de vídeos que se listarán.
     for nombre in $(ls $videos/{*.avi,*.mp4,*.flv} 2>/dev/null)
 ...
 ```
+Los videos se reproducen sin sonido. Si no quiere ésta caracteristica, elimine el parámetro de _mpv_:
+```bash
+--no-audio
+```
+Finalmente, busque desde Google, vídeos para colocar en el directorio que indica la variable _videos_.
+
+Por ejemplo, yo utilice los términos: _'video ambient loop'_
+
+>_Nota: tenga en cuenta el tipo de licencia del video._
+
+Luego, puede utilizar algún programa para descargar los videos, yo utilizo [youtube-dl](https://rg3.github.io/youtube-dl/).
 
 Eso es todo.
 
