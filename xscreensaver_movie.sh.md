@@ -1,10 +1,11 @@
+
 ### xscreensaver_movie.sh ###
 
 Éste script se utiliza con el programa xscreensaver-demo, para **reproducir vídeo como protector de pantalla**.
 
 Primero se buscan los archivos de vídeo en un directorio, luego de esa lista, se reproduce uno de ellos seleccionado aleatoriamente.
 
->_Nota: 'seleccionado aleatoriamente.' significa uno diferente (probablemente) cada ves que se activa el protector de pantalla_
+>_Nota: 'seleccionado aleatoriamente.' significa uno diferente (probablemente) cada vez que se activa el protector de pantalla_
 
 Programas:
 * xscreensaver
@@ -23,7 +24,7 @@ Agregar la siguiente línea dentro del bloque _programs_:
 ```bash
 "Video aleatorio" $HOME/.local/bin/xscreensaver_movie.sh $XSCREENSAVER_WINDOW  \n\
 ```
-Éste ítem, "Video aleatorio", se mostrara en la lista de selección del programa _xscreensaver-demo_
+Éste ítem, "Video aleatorio", se mostrará luego en la lista de selección del programa _xscreensaver-demo_
 
 
 **B)** Copiar el _script_ [xscreensaver_movie.sh](https://github.com/daltomi/bashinshell/blob/master/xscreensaver_movie.sh) al directorio **~/.local/bin/**
@@ -45,18 +46,18 @@ Un poco más abajo se puede editar los formatos de vídeos que se listarán.
     for nombre in $(ls $videos/{*.avi,*.mp4,*.flv} 2>/dev/null)
 ...
 ```
-Los videos se reproducen sin sonido. Si no quiere ésta caracteristica, elimine el parámetro de _mpv_:
+Los vídeos se reproducen sin sonido. Si no quiere ésta característica, elimine el parámetro de _mpv_:
 ```bash
 --no-audio
 ```
-Finalmente, busque desde Google, vídeos para colocar en el directorio que indica la variable _videos_.
+Finalmente, busque desde Google, vídeos para colocar en el directorio que indica la variable _vídeos_.
 
 Por ejemplo, yo utilice los términos: _'video ambient loop'_
 
->_Nota: tenga en cuenta el tipo de licencia del video._
+>_Nota: tenga en cuenta el tipo de licencia del vídeo._
 
-Luego, puede utilizar algún programa para descargar los videos, yo utilizo [youtube-dl](https://rg3.github.io/youtube-dl/).
+Luego, puede utilizar algún programa para descargar los vídeos, yo utilizo [youtube-dl](https://rg3.github.io/youtube-dl/).
 
-Eso es todo.
+Eso es todo :)
 
 Saludos.
